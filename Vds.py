@@ -7,7 +7,7 @@ import os
 import threading
 import importlib
 
-TOKEN = "8668348358:AAF1T_Mqo8ZKJguRAoNSESndB8EGqcyxVFs"
+TOKEN = "8631153881:AAHgfNry9z5c_0Fh3qdLuwPfM8x_s003sD0"
 ADMIN_ID = 7250471858
 bot = telebot.TeleBot(TOKEN)
 
